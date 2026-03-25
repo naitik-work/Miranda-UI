@@ -9,90 +9,136 @@
     box-sizing: border-box;
 }
 
-html, body {
-    height: 100%;
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
     width: 100%;
+    background-color: #222;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #222;
 }
 
 #main {
     background-color: #222;
     overflow-x: hidden;
+    width: 100%;
+    position: relative;
 }
 
 #page1 {
-    min-height: 110vh;
-    width: 100vw;
+    min-height: 100vh;
+    width: 100%;
     background-color: #C4BCB3;
     position: relative;
-    
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
 }
 
 #nav {
-    height: 110px;
+    height: 80px;
     width: 100%;
     display: flex;
-    padding: 0 30px;
+    padding: 0 clamp(15px, 5%, 30px);
     align-items: center;
     justify-content: space-between;
     border-bottom: 1px solid #222;
+    flex-shrink: 0;
+    margin: 0;
+    background-color: #C4BCB3;
 }
 
 #nav img {
-    height: 29px;
-    width: 30%;
+    height: clamp(20px, 4vw, 29px);
+    width: auto;
+    max-width: 30%;
 }
 
 #nav h5 {
-    font-size: 20px;
+    font-size: clamp(14px, 3vw, 20px);
     font-weight: 100;
-    width: 30%;
-
+    flex: 1;
 }
 
 #nav i {
-    width: 30%;
+    flex: 1;
     text-align: right;
+    font-size: clamp(20px, 5vw, 28px);
+    cursor: pointer;
 }
 
 #elems {
-    /* background-color: red; */
-    height: 430px;
+    height: auto;
+    min-height: 300px;
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
-    padding: 40px 60px;
+    padding: clamp(20px, 5%, 40px) clamp(20px, 5%, 60px);
+    gap: clamp(10px, 3%, 20px);
+    flex-wrap: wrap;
+    margin: 0;
+    background-color: #C4BCB3;
 }
 
 #elem1 {
-    width: 30%;
-    height: 100%;
-    /* background-color: blue; */
-
-
+    width: calc(33.333% - 13px);
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
 }
 
 #elem2 {
-    width: 30%;
-    height: 100%;
-    /* background-color: blue; */
+    width: calc(33.333% - 13px);
+    height: auto;
+    min-height: 300px;
     border-right: 2px solid #acacac;
-    padding: 20px 60px;
-    text-align: center;
     border-left: 2px solid #a5a5a5;
+    padding: clamp(15px, 3%, 20px) clamp(20px, 3%, 60px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 #elem3 {
-    width: 30%;
-    height: 100%;
-    /* background-color: blue; */
+    width: calc(33.333% - 13px);
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
 }
 
 #elem1 #image-div {
-    height: 60%;
+    height: 200px;
     width: 100%;
     overflow: hidden;
+    margin-bottom: 15px;
 }
-
 
 #image-div img {
     height: 100%;
@@ -102,9 +148,10 @@ html, body {
 }
 
 #elem3 #image-div {
-    height: 60%;
+    height: 200px;
     width: 100%;
     overflow: hidden;
+    margin-bottom: 15px;
 }
 
 #image-div:hover img {
@@ -112,9 +159,9 @@ html, body {
 }
 
 #elem1 h4 {
-    font-size: 24px;
-    margin-top: 20px;
-    margin-bottom: 10px;
+    font-size: clamp(16px, 4vw, 24px);
+    margin-top: 10px;
+    margin-bottom: 8px;
     font-family: canopee;
 }
 
@@ -122,23 +169,25 @@ html, body {
     background-color: #B43B12;
     color: #C4BCB3;
     font-weight: 100;
-    font-size: 18px;
-    padding: 4px;
+    font-size: clamp(12px, 2.5vw, 18px);
+    padding: 4px 8px;
     margin-left: 10px;
     border-radius: 5px;
+    display: inline-block;
 }
 
 #elem1 p {
-    font-size: 23px;
+    font-size: clamp(14px, 2.5vw, 23px);
     font-family: domain;
     font-weight: 100;
     color: #656565;
+    line-height: 1.4;
 }
 
 #elem3 h4 {
-    font-size: 24px;
-    margin-top: 20px;
-    margin-bottom: 10px;
+    font-size: clamp(16px, 4vw, 24px);
+    margin-top: 10px;
+    margin-bottom: 8px;
     font-family: canopee;
 }
 
@@ -146,187 +195,220 @@ html, body {
     background-color: #B43B12;
     color: #C4BCB3;
     font-weight: 100;
-    font-size: 18px;
-    padding: 4px;
+    font-size: clamp(12px, 2.5vw, 18px);
+    padding: 4px 8px;
     margin-left: 10px;
     border-radius: 5px;
+    display: inline-block;
 }
 
 #elem3 p {
-    font-size: 23px;
+    font-size: clamp(14px, 2.5vw, 23px);
     font-family: domain;
     font-weight: 100;
     color: #656565;
+    line-height: 1.4;
 }
 
 #elem2 h2 {
     font-family: canopee;
-    font-size: 75px;
+    font-size: clamp(32px, 8vw, 75px);
     font-weight: 100;
 }
 
 #elem2 h3 {
     font-family: domain;
-    font-size: 50px;
-    /* background-color: red; */
+    font-size: clamp(24px, 6vw, 50px);
     color: #2f2f2f;
     font-weight: 100;
-    margin: 20px 0;
+    margin: clamp(10px, 2vw, 20px) 0;
+    line-height: 1.2;
 }
 
 #elem2 h6 {
     font-family: domain;
-    font-size: 20px;
-    /* background-color: red; */
+    font-size: clamp(12px, 2.5vw, 20px);
     color: #2f2f2f;
     font-weight: 100;
 }
 
 #page1 h1 {
-    margin-top: 25px;
-    font-size: 580px;
-    letter-spacing: -25px;
+    margin-top: clamp(15px, 3vw, 25px);
+    font-size: clamp(60px, 20vw, 580px);
+    letter-spacing: -0.03em;
     font-weight: 100;
     font-family: canopee;
     background-color: #1C1C19;
     color: #C4BCB3;
-    line-height: 450px;
+    line-height: 0.9;
     width: 96%;
     margin-left: 2%;
+    padding: clamp(10px, 2vw, 20px) 0;
 }
 #page2{
-    height: 150vh;
+    height: auto;
+    min-height: 100vh;
     width: 100%;
     background-color: #C4BCB3;
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
-    padding: 40px 40px;
-
+    padding: clamp(20px, 5%, 40px);
+    gap: clamp(10px, 3%, 30px);
+    flex-wrap: wrap;
 }
+
 #page2-left{
-    height: 100%;
-    width: 35%;
+    height: auto;
+    width: 100%;
     background-color: #C4BCB3;
-    padding: 40px;
-    border-right: 1px solid #2a2a2a;
-
-
+    padding: clamp(15px, 3%, 40px);
+    border-right: none;
+    border-bottom: 1px solid #2a2a2a;
 }
+
 #page2-left h2{
     font-family: canopee;
-    font-size: 100px;
+    font-size: clamp(32px, 8vw, 100px);
     text-align: center;
-    line-height: 150px;
+    line-height: 1.2;
     font-weight: 100;
-
 }
+
 #page2-left h2 span{
     font-family: canopee;
-    font-size: 170px;
+    font-size: clamp(48px, 12vw, 170px);
     text-align: center;
-    line-height: 140px;
+    line-height: 1.1;
     font-weight: 800;
     margin-right: 10px;
+    display: block;
+}
 
-}
 #page2-left img{
-    height: 50%;
+    height: auto;
     width: 100%;
+    max-height: 400px;
     object-fit: cover;
+    margin: clamp(15px, 3vh, 30px) 0;
 }
+
 #page2-left p{
-   font-size: 34px;
+   font-size: clamp(18px, 4vw, 34px);
    font-family: domain;
    color: #2f2f2f;
-   margin-top: -5px;
+   margin-top: 10px;
+   line-height: 1.4;
 }
+
 #page2-left p span{
-    font-size: 90px;
+    font-size: clamp(32px, 8vw, 90px);
     font-family: Canopee;
     color: #C4BCB3;
     background-color: #2f2f2f;
+    padding: 5px 10px;
+    display: inline-block;
     margin-top: 10px;
 }
+
 #page2-right{
-    height: 100%;
-    width: 60%;
-    padding: 0px 60px;
-}
-#page2-right img{
-    height: 53%;
+    height: auto;
     width: 100%;
-    object-fit: cover;
+    padding: clamp(15px, 3%, 60px);
 }
+
+#page2-right img{
+    height: auto;
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    margin-bottom: clamp(15px, 3vh, 45px);
+}
+
 #page2-right h1{
-    margin-top: 45px;
     font-family: Canopee;
-    font-size: 105px;
-    letter-spacing: -4px;
+    font-size: clamp(24px, 6vw, 105px);
+    letter-spacing: -0.02em;
     font-weight: 100;
+    line-height: 1.1;
 }
 #page3{
-    padding-bottom: 30px;
+    padding: clamp(20px, 3vh, 30px) clamp(15px, 5%, 40px);
     position: relative;
     background-color: #C4BCB3;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
 }
+
 #page3 h1{
-    font-size: 400px;
+    font-size: clamp(40px, 15vw, 400px);
     font-weight: 100;
-    letter-spacing: -10px;
+    letter-spacing: -0.02em;
     background-color: #1C1C19;
     width: fit-content;
     color: #C4BCB3;
     margin-left: 2%;
-    padding: 0 20px;
-    line-height: 400px;
+    padding: clamp(10px, 2vw, 20px);
+    line-height: 0.9;
     font-family: Canopee;
-
 }
+
 #page3 img{
-    height: 411px;
+    height: auto;
+    width: clamp(100px, 30vw, 411px);
     position: absolute;
-    top: 0;
-    right: 6%;
-
-
+    top: 50%;
+    right: clamp(15px, 3%, 6%);
+    transform: translateY(-50%);
+    object-fit: contain;
 }
 #page4{
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
     width: 100%;
     display: flex;
+    flex-wrap: wrap;
     align-content: center;
     justify-content: space-between;
     background-color: #C4BCB3;
+    gap: 0;
+}
 
-}
 #page4-left {
-    height: 100%;
-    width: 65%;
-    padding: 50px 20px;
+    height: auto;
+    width: 100%;
+    padding: clamp(20px, 5%, 50px);
+    min-height: 400px;
 }
+
 #page4-right {
-    height: 100%;
-    width: 35%;
-    padding: 80px 60px;
+    height: auto;
+    width: 100%;
+    padding: clamp(20px, 5%, 60px);
     background-color: #C4BCB3;
 }
+
 #page4-left img{
-    height: 100%;
+    height: auto;
     width: 100%;
+    max-height: 500px;
     object-fit: cover;
 }
+
 #page4-right p{
-    font-size: 30px;
+    font-size: clamp(16px, 4vw, 30px);
     font-family: domain;
     color: #2f2f2f;
-    margin-bottom: 30px;
+    margin-bottom: clamp(15px, 3vh, 30px);
     font-weight: 90;
-    line-height: 35px;
+    line-height: 1.5;
 }
+
 #page4-right #anda{
-    height: 170px;
+    height: clamp(120px, 25vw, 170px);
     width: 100%;
+    max-width: 300px;
     border-radius: 50%;
     border: 1px solid #2f2f2f;
     background-color: #C4BCB3;
@@ -336,39 +418,44 @@ html, body {
     flex-wrap: nowrap;
     overflow: hidden;
 }
+
 #anda h1{
-    font-size: 60px;
+    font-size: clamp(32px, 6vw, 60px);
     font-family: canopee;
     font-weight: 100;
     height: 100%;
     width: 100%;
-    display: inline-block;
     display: flex;
     align-items: center;
     justify-content: center;
     transform: translateX(-26%);
     transition: all ease 0.6s;
+    white-space: nowrap;
 }
+
 #anda img{
-    height: 60px;
+    height: clamp(40px, 8vw, 60px);
+    width: auto;
     transform: translateX(-120%);
     transition: all ease 0.6s;
+    flex-shrink: 0;
 }
+
 #anda:hover img{
     transform: translateX(76%);
     transition: all ease 0.6s;
 }
+
 #anda:hover h1{
     transform: translateX(140%);
     transition: all ease 0.6s;
 }
 #page5 {
-    padding: 25px 0;
+    padding: clamp(15px, 3vh, 25px) 0;
     width: 100%;
     background-color: #C4BCB3;
     border-top: 1px solid #2f2f2f;
     border-bottom: 1px solid #2f2f2f;
-
     white-space: nowrap;
     overflow-x: auto;
     overflow-y: hidden;
@@ -379,13 +466,12 @@ html, body {
 }
 
 #page5 h1 {
-    font-size: 100px;
+    font-size: clamp(32px, 10vw, 100px);
     font-family: domain;
     font-weight: 100;
     display: inline-block;
-    /* background-color: red; */
     animation-timing-function: linear;
-    margin-right: 30px;
+    margin-right: clamp(15px, 3vw, 30px);
     animation-name: scroll;
     animation-duration: 3s;
     animation-iteration-count: infinite;
@@ -395,7 +481,7 @@ html, body {
     font-family: canopee;
     background-color: #1b1b1b;
     color: #C4BCB3;
-    padding: 0 12px;
+    padding: clamp(4px, 1vw, 12px);
 }
 
 #page6 {
@@ -410,10 +496,173 @@ html, body {
     }
 
     100% {
-        transform: translateX(calc(-100% - 34px));
+        transform: translateX(calc(-100% - 30px));
     }
 }
 
 #page5:hover h1{
     animation-play-state: paused;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+@media (min-width: 768px) {
+    #elems {
+        flex-wrap: nowrap;
+        height: 430px;
+        align-items: center;
+    }
+    
+    #elem1 {
+        width: calc(33.333% - 13px);
+        height: 100%;
+    }
+    
+    #elem2 {
+        width: calc(33.333% - 13px);
+        height: 100%;
+    }
+    
+    #elem3 {
+        width: calc(33.333% - 13px);
+        height: 100%;
+    }
+    
+    #elem1 #image-div,
+    #elem3 #image-div {
+        height: 60%;
+        margin-bottom: 0;
+    }
+    
+    #page2 {
+        height: 150vh;
+        padding: 40px 40px;
+        flex-wrap: nowrap;
+        align-items: center;
+    }
+    
+    #page2-left {
+        width: 35%;
+        height: 100%;
+        border-right: 1px solid #2a2a2a;
+        border-bottom: none;
+    }
+    
+    #page2-left img {
+        height: 50%;
+        max-height: none;
+        margin: 0;
+    }
+    
+    #page2-right {
+        width: 60%;
+        height: 100%;
+        padding: 0 60px;
+    }
+    
+    #page2-right img {
+        height: 53%;
+        max-height: none;
+        margin-bottom: 45px;
+    }
+    
+    #page4 {
+        height: 100vh;
+        flex-wrap: nowrap;
+    }
+    
+    #page4-left {
+        width: 65%;
+        height: 100%;
+        min-height: auto;
+        padding: 50px 20px;
+    }
+    
+    #page4-left img {
+        height: 100%;
+        max-height: none;
+    }
+    
+    #page4-right {
+        width: 35%;
+        height: 100%;
+        padding: 80px 60px;
+    }
+    
+    #page4-right #anda {
+        height: 170px;
+        max-width: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    #nav {
+        height: 70px;
+    }
+    
+    #nav img {
+        max-width: 25%;
+    }
+    
+    #nav i {
+        cursor: pointer;
+        font-size: 24px;
+    }
+    
+    #elems {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 15px;
+    }
+    
+    #elem1,
+    #elem2,
+    #elem3 {
+        width: 100%;
+        min-height: auto;
+        margin-bottom: 30px;
+        padding: 0 15px;
+    }
+    
+    #elem2 {
+        border-right: none;
+        border-left: none;
+        border-bottom: 1px solid #acacac;
+        border-top: 1px solid #acacac;
+        margin: 20px 0;
+        padding: 20px 15px;
+    }
+    
+    #elem1 #image-div,
+    #elem3 #image-div {
+        height: 200px;
+        margin-bottom: 15px;
+    }
+    
+    #page1 h1 {
+        font-size: 48px;
+    }
+    
+    #page3 {
+        min-height: 200px;
+    }
+    
+    #page3 h1 {
+        font-size: 36px;
+        background-color: #C4BCB3;
+        color: #2f2f2f;
+        margin: 20px 0;
+    }
+    
+    #page3 img {
+        position: relative;
+        width: 80%;
+        max-width: 200px;
+        top: auto;
+        right: auto;
+        transform: none;
+        margin: 20px auto;
+        display: block;
+    }
 }
